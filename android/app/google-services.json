@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "341355140303",
+    "project_id": "sabatuffi",
+    "storage_bucket": "sabatuffi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341355140303:android:c0995b3363a376941a93ba",
+        "android_client_info": {
+          "package_name": "com.example.divery_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk3555Td21cDCPtp0jhiHWaSlC_ltWBLc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
